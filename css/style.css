@@ -29,7 +29,6 @@
     :root {
         --fs-h1: 4.5rem;
         --fs-h2: 3.75rem;
-        --fs-j3: 1.5rem;
         --fs-body: 1.125rem;
     }
 }
@@ -334,7 +333,7 @@ header {
     margin: 0 auto;
 }
 
-.about-me--img {
+.about-me__img {
     box-shadow: var(--box-shadow);
 }
 
