@@ -53,6 +53,7 @@ section {
 img {
     display: block;
     max-width: 100%;
+    height: auto;
 }
 
 strong {
@@ -301,7 +302,7 @@ header {
 
 .my-services {
     background-color: var(--clr-dark);
-    background-image: url(../img/services-bg.jpg);
+    background-image: url(../img/services-bg.webp);
     background-size: cover;
     color: var(--clr-light);
     text-align: center;
