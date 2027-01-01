@@ -69,8 +69,13 @@ button:focus { /* button:focus overrides normalize.css */
 /* Accent outlines only have enough contrast on dark backgrounds */
 .nav :focus,
 .nav-open .nav-toggle:focus,
+.my-work :focus,
 .footer :focus {
     outline-color: var(--clr-accent);
+}
+
+.my-work .card :focus {
+    outline-color: var(--clr-dark);
 }
 
 h1,
@@ -387,40 +392,82 @@ header {
     text-align: center;
 }
 
-.section__subtitle--work {
-    color: var(--clr-accent);
-    font-weight: var(--fw-bold);
-    margin-bottom: 2em;
+.work__heading {
+    font-size: var(--fs-h2);
+    margin: 1.5em 0 .75em;
 }
 
-.portfolio {
+.work__heading:first-child {
+    margin-top: 0;
+}
+
+.cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 1.5em;
+    max-width: 1200px;
+    margin: 0 auto 1.5em;
+    padding: 0;
+    list-style: none;
+    text-align: left;
 }
 
-.portfolio__item {
-    background: var(--clr-accent);
+.cards--featured {
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background: var(--clr-light);
+    color: var(--clr-dark);
+}
+
+.card__img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+}
+
+.card__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.25em;
+}
+
+.card__body p {
+    margin: .5em 0 0;
+}
+
+.card__title {
+    font-size: var(--fs-h3);
+    line-height: 1.2;
+    margin: 0;
+}
+
+.card__body .card__tech {
+    font-family: var(--ff-secondary);
+    font-size: .85rem;
+    margin-bottom: 1em;
+}
+
+/* Pushes links to the bottom so they line up across a row */
+.card__link {
+    margin-top: auto;
+    align-self: flex-start;
+    color: inherit;
+    font-weight: var(--fw-bold);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
     overflow: hidden;
-}
-
-.portfolio__img {
-    transition: transform 750ms cubic-bezier(.5, 0, .5, 1),
-    opacity 250ms linear;
-}
-
-/* Two-tone ring stays visible over both light and dark screenshots */
-.portfolio__item:focus {
-    position: relative;
-    z-index: 2;
-    outline: 3px solid var(--clr-dark);
-    outline-offset: 0;
-    box-shadow: 0 0 0 6px var(--clr-light);
-}
-
-.portfolio__img:hover,
-.portfolio__item:focus .portfolio__img {
-    transform: scale(1.2);
-    opacity: .5;
+    clip-path: inset(50%);
+    white-space: nowrap;
 }
 
 /* Footer */

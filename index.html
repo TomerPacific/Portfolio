@@ -117,48 +117,115 @@
 
         <!-- My Work -->
         <section class="my-work" id="work">
-            <h2 class="section__title section__title--work">My work</h2>
-            <p class="section__subtitle section__subtitle--work">A selection of my range of work</p>
+            <h2 class="work__heading">Apps and tools</h2>
+            <ul class="cards cards--featured">
+                <li class="card">
+                    <img src="img/portfolio-birthday-calendar.webp" width="640" height="640" loading="lazy" alt="" class="card__img">
+                    <div class="card__body">
+                        <h3 class="card__title">Birthday Calendar</h3>
+                        <p>Saves birthdays and reminds you when they arrive.</p>
+                        <p class="card__tech">Flutter · Dart</p>
+                        <a href="https://play.google.com/store/apps/details?id=com.tomerpacific.birthday_calendar" class="card__link">Google Play<span class="visually-hidden">: Birthday Calendar</span></a>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="img/portfolio-laundry-symbols.webp" width="640" height="640" loading="lazy" alt="" class="card__img">
+                    <div class="card__body">
+                        <h3 class="card__title">Laundry Symbols</h3>
+                        <p>Explains what the symbols on your care labels mean.</p>
+                        <p class="card__tech">Kotlin · Jetpack Compose</p>
+                        <a href="https://play.google.com/store/apps/details?id=com.tomerpacific.laundry" class="card__link">Google Play<span class="visually-hidden">: Laundry Symbols</span></a>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="img/portfolio-car-identifier.webp" width="639" height="639" loading="lazy" alt="" class="card__img">
+                    <div class="card__body">
+                        <h3 class="card__title">Car Identifier</h3>
+                        <p>Looks up a car from a photo or its license plate number.</p>
+                        <p class="card__tech">Kotlin · Jetpack Compose</p>
+                        <a href="https://play.google.com/store/apps/details?id=com.tomerpacific.caridentifier" class="card__link">Google Play<span class="visually-hidden">: Car Identifier</span></a>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="img/portfolio-flutter-dropdown.webp" width="640" height="640" loading="lazy" alt="" class="card__img">
+                    <div class="card__body">
+                        <h3 class="card__title">Enhanced Drop Down</h3>
+                        <p>A customizable dropdown widget with a built-in label.</p>
+                        <p class="card__tech">Flutter · Dart</p>
+                        <a href="https://pub.dev/packages/enhanced_drop_down" class="card__link">pub.dev<span class="visually-hidden">: Enhanced Drop Down</span></a>
+                    </div>
+                </li>
+            </ul>
+            <ul class="cards">
+                <li class="card">
+                    <div class="card__body">
+                        <h3 class="card__title">Project Checker</h3>
+                        <p>Shows whether each of my projects is online.</p>
+                        <p class="card__tech">Vue · TypeScript · Node.js</p>
+                        <a href="https://github.com/TomerPacific/ProjectChecker" class="card__link">GitHub<span class="visually-hidden">: Project Checker</span></a>
+                    </div>
+                </li>
+                <li class="card">
+                    <div class="card__body">
+                        <h3 class="card__title">GitHub Utilities</h3>
+                        <p>Looks up a GitHub user’s repositories and followers.</p>
+                        <p class="card__tech">JavaScript · GitHub API</p>
+                        <a href="https://tomerpacific.github.io/github-utils/" class="card__link">Live site<span class="visually-hidden">: GitHub Utilities</span></a>
+                    </div>
+                </li>
+            </ul>
 
-            <div class="portfolio">
-                <a href="https://medium.com/better-programming/how-expo-is-fooling-everyone-adf7f34d7528" class="portfolio__item">
-                    <img src="img/portfolio-article-expo.webp" width="480" height="480" loading="lazy" alt="Article: How Expo Is Fooling Everyone" class="portfolio__img" title="Medium Article About Expo">
-                </a>
-                <a href="https://play.google.com/store/apps/details?id=com.tomerpacific.birthday_calendar&hl=en&gl=US" class="portfolio__item">
-                    <img src="img/portfolio-birthday-calendar.webp" width="640" height="640" loading="lazy" alt="Birthday Calendar, an Android app" class="portfolio__img" title="Birthday Calendar">
-                </a>
-                <a href="https://medium.com/flutter-community/serializing-your-object-in-flutter-ab510f0b8b47" class="portfolio__item">
-                    <img src="img/portfolio-article-serializee-flutter.webp" width="480" height="480" loading="lazy" alt="Article: Serializing Your Object in Flutter" class="portfolio__img" title="Medium Article About Serialization in Flutter">
-                </a>
-                <a href="https://chrome.google.com/webstore/detail/gifted/jmhifaldhcbhfdgdbneekdaloednddco" class="portfolio__item">
-                    <img src="img/portfolio-gifted.webp" width="480" height="480" loading="lazy" alt="Gifted, a Chrome extension" class="portfolio__img" title="Chrome Extension">
-                </a>
-                <a href="https://medium.com/free-code-camp/an-explanation-of-progressive-web-apps-for-the-non-pwa-crowd-8a400e275ea1" class="portfolio__item">
-                    <img src="img/portfolio-article-pwa.webp" width="480" height="480" loading="lazy" alt="Article: An Explanation of Progressive Web Apps for the Non-PWA Crowd" class="portfolio__img" title="Medium Article About PWA">
-                </a>
-                <a href="https://tomerpacific.github.io/github-utils/" class="portfolio__item">
-                    <img src="img/portfolio-github.webp" width="480" height="480" loading="lazy" alt="GitHub Utilities, a web project" class="portfolio__img" title="GitHub Utilities Project">
-                </a>
-                <a href="https://pub.dev/packages/enhanced_drop_down#-readme-tab-" class="portfolio__item">
-                    <img src="img/portfolio-flutter-dropdown.webp" width="640" height="640" loading="lazy" alt="Enhanced Drop Down, a Flutter package" class="portfolio__img" title="Flutter Package">
-                </a>
-                <a href="https://medium.com/flutter-community/local-notifications-in-flutter-746eb1d606c6" class="portfolio__item">
-                    <img src="img/portfolio-flutter-local-notifications.webp" width="456" height="456" loading="lazy" alt="Article: Local Notifications in Flutter" class="portfolio__img" title="Flutter Local Notifications Article">
-                </a>
-                <a href="https://github.com/TomerPacific/ProjectChecker" class="portfolio__item">
-                    <img src="img/portfolio-project-checker.webp" width="480" height="480" loading="lazy" alt="Project Checker, a project status service" class="portfolio__img" title="Project Checker">
-                </a>
-                <a href="https://proandroiddev.com/camera2-everything-you-wanted-to-know-2501f9fd846a" class="portfolio__item">
-                    <img src="img/portfolio-camera-2-api.webp" width="640" height="640" loading="lazy" alt="Article: Camera2, Everything You Wanted to Know" class="portfolio__img" title="Android Camera 2 API Article">
-                </a>
-                <a href="https://betterprogramming.pub/is-jetpack-compose-ready-for-you-eae6c93ad3f8" class="portfolio__item">
-                    <img src="img/portfolio-jetpack-compose.webp" width="640" height="640" loading="lazy" alt="Article: Is Jetpack Compose Ready for You?" class="portfolio__img" title="Jetpack Compose Article">
-                </a>
-                <a href="https://play.google.com/store/apps/details?id=com.tomerpacific.caridentifier" class="portfolio__item">
-                    <img src="img/portfolio-car-identifier.webp" width="639" height="639" loading="lazy" alt="Car Identifier" class="portfolio__img" title="Car Identifier">
-                </a>
-                
-            </div>
+            <h2 class="work__heading">Selected writing</h2>
+            <ul class="cards">
+                <li class="card">
+                    <div class="card__body">
+                        <h3 class="card__title">Is Jetpack Compose Ready for You?</h3>
+                        <p>Where Compose stood a year after its release.</p>
+                        <p class="card__tech">Jetpack Compose</p>
+                        <a href="https://betterprogramming.pub/is-jetpack-compose-ready-for-you-eae6c93ad3f8" class="card__link">Better Programming<span class="visually-hidden">: Is Jetpack Compose Ready for You?</span></a>
+                    </div>
+                </li>
+                <li class="card">
+                    <div class="card__body">
+                        <h3 class="card__title">How Expo Is Fooling Everyone</h3>
+                        <p>Hidden “gems” that developers using Expo aren’t told about.</p>
+                        <p class="card__tech">Expo · React Native</p>
+                        <a href="https://medium.com/better-programming/how-expo-is-fooling-everyone-adf7f34d7528" class="card__link">Better Programming<span class="visually-hidden">: How Expo Is Fooling Everyone</span></a>
+                    </div>
+                </li>
+                <li class="card">
+                    <div class="card__body">
+                        <h3 class="card__title">Serializing Your Object In Flutter</h3>
+                        <p>How to serialize and deserialize objects.</p>
+                        <p class="card__tech">Flutter · Dart</p>
+                        <a href="https://medium.com/flutter-community/serializing-your-object-in-flutter-ab510f0b8b47" class="card__link">Flutter Community<span class="visually-hidden">: Serializing Your Object In Flutter</span></a>
+                    </div>
+                </li>
+                <li class="card">
+                    <div class="card__body">
+                        <h3 class="card__title">Local Notifications In Flutter</h3>
+                        <p>How to notify your users from a Flutter app.</p>
+                        <p class="card__tech">Flutter · Dart</p>
+                        <a href="https://medium.com/flutter-community/local-notifications-in-flutter-746eb1d606c6" class="card__link">Flutter Community<span class="visually-hidden">: Local Notifications In Flutter</span></a>
+                    </div>
+                </li>
+                <li class="card">
+                    <div class="card__body">
+                        <h3 class="card__title">Camera2: Everything You Wanted To Know</h3>
+                        <p>A guide to Android’s Camera2 API.</p>
+                        <p class="card__tech">Android</p>
+                        <a href="https://proandroiddev.com/camera2-everything-you-wanted-to-know-2501f9fd846a" class="card__link">ProAndroidDev<span class="visually-hidden">: Camera2: Everything You Wanted To Know</span></a>
+                    </div>
+                </li>
+                <li class="card">
+                    <div class="card__body">
+                        <h3 class="card__title">An Explanation of Progressive Web Apps for the Non-PWA Crowd</h3>
+                        <p>What PWAs are, for people new to them.</p>
+                        <p class="card__tech">Web · PWA</p>
+                        <a href="https://medium.com/free-code-camp/an-explanation-of-progressive-web-apps-for-the-non-pwa-crowd-8a400e275ea1" class="card__link">freeCodeCamp<span class="visually-hidden">: An Explanation of Progressive Web Apps for the Non-PWA Crowd</span></a>
+                    </div>
+                </li>
+            </ul>
 
         </section>
 
