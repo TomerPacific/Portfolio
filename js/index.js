@@ -29,3 +29,8 @@ document.addEventListener('keydown', event => {
         navbarToggle.focus();
     }
 });
+
+// Closes the menu when the window widens past the small-screen layout
+window.matchMedia('(min-width: 600px)').addEventListener('change', event => {
+    if (event.matches) setNavOpen(false);
+});
