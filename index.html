@@ -4,6 +4,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="light dark">
         <title>Tomer Ben-Rachel's Portfolio</title>
         <meta name="description" content="Portfolio of Tomer Ben-Rachel, a Mobile &amp; FullStack developer. Apps, open source projects and technical articles.">
         <meta property="og:type" content="website">
@@ -16,108 +17,49 @@
         <meta property="og:image:alt" content="Black-and-white photo of Tomer Ben-Rachel deep in thought">
         <meta name="twitter:card" content="summary_large_image">
         <link rel="stylesheet" href="normalize.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css" integrity="sha256-46qynGAkLSFpVbEBog43gvNhfrOj+BmwXdxFgVK/Kvc=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css" integrity="sha256-46qynGAkLSFpVbEBog43gvNhfrOj+BmwXdxFgVK/Kvc=" crossorigin="anonymous">
         <link rel="stylesheet" href="css/style.css">
-        <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro:400,900|Source+Sans+Pro:300,900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro:400,900|Source+Sans+Pro:400,600,900&display=swap" rel="stylesheet">
         <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     </head>
     <body>
         <header>
             <div class="logo">
-                <img src="img/devtomer.png" alt="Site Logo">
+                <a href="#home"><img src="img/devtomer.png" alt="tomerbenrachel, back to top"></a>
             </div>
-            
-            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+
+            <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
                 <span class="hamburger"></span>
             </button>
 
             <nav class="nav" id="site-nav">
                 <ul class="nav__list">
                     <li class="nav__item">
-                        <a href="#home" class="nav__link">Home</a>
+                        <a href="#work" class="nav__link">Work</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#services" class="nav__link">My Services</a>
+                        <a href="#writing" class="nav__link">Writing</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#about" class="nav__link">About Me</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#work" class="nav__link">My Work</a>
+                        <a href="#about" class="nav__link">About</a>
                     </li>
                 </ul>
             </nav>
         </header>
 
-        <!-- Introduction -->
+        <main>
         <section class="intro" id="home">
-            <h1 class="section__title section__title--intro">
-                Hi, I am <strong>Tomer <span class="nowrap">Ben-Rachel</span></strong>
-            </h1>
-
-            <p class="section__subtitle section__subtitle--intro">Mobile &amp; FullStack Dev</p>
-            <img src="img/dev-tomer-03.webp" width="800" height="1199" alt="A picture of Tomer Ben-Rachel" class="intro__img">
-            
-        </section>
-
-        <!-- My Services -->
-        <section class="my-services" id="services">
-            <h2 class="section__title section__title--services">What I Do</h2>
-            <div class="services">
-                <div class="service">
-                    <h3>Mobile Development</h3>
-                    <p>
-                        Working in mobile since 2016. Today I build an <strong>SDK</strong> for Android and iOS used by millions, and publish my own apps and <strong>Flutter</strong> packages.
-                    </p>
-                </div>
-
-                <div class="service">
-                    <h3>Frontend Development</h3>
-                    <p>
-                        I use <strong>TypeScript</strong> at work, and explore React, Vue and Angular through side projects.
-                    </p>
-                </div>
-
-                <div class="service">
-                    <h3>Backend Development</h3>
-                    <p>
-                        I build <strong>NodeJS</strong> services for my side projects, including one that checks they're all online.
-                    </p>
-                </div>
-
-                <div class="service">
-                    <h3>Technical Articles</h3>
-                    <p>
-                        I write up the hard problems I solve, in 78 articles on <strong>Medium</strong>, <strong>freeCodeCamp News</strong> and <strong>HackerNoon</strong>.
-                    </p>
-                </div>
-
-
+            <img src="img/dev-tomer-03.webp" width="800" height="1199" alt="Tomer Ben-Rachel at his laptop, deep in thought" class="intro__img">
+            <h1 class="intro__name">Tomer <span>Ben-</span><span>Rachel</span></h1>
+            <div class="intro__block">
+                <p class="intro__role">Mobile &amp; FullStack Dev</p>
+                <p><strong>Millions</strong> use the mobile SDK I help build</p>
+                <p><strong>78</strong> technical articles written</p>
             </div>
         </section>
-
-        <!-- About Me -->
-        <section class="about-me" id="about">
-            <h2 class="section__title section__title--about">Who I am</h2>
-            <p class="section__subtitle section__subtitle--about">
-                A Mobile &amp; FullStack developer, always eager to learn more
-            </p>
-            <div class="about-me__body">
-                <p>
-                    I am a passionate developer, that has not pigeon holed himself into one area of coding.
-                    While I am working in a Mobile setting, I also code in FED and BED environments.
-                    I enjoy exploring new technologies and figuring things out by trial and error.
-                    I thrive when working with others and am profoundly apt in mentoring those around me. 
-                </p>
-            </div>
-
-            <img src="img/dev-tomer-02.webp" width="488" height="724" loading="lazy" alt="A picture of Tomer Ben-Rachel" class="about-me__img">
-
-        </section>
-
         <!-- My Work -->
         <section class="my-work" id="work">
-            <h2 class="work__heading">Apps and tools</h2>
+            <h2 class="work__heading">Apps &amp; tools</h2>
             <ul class="cards cards--featured">
                 <li class="card">
                     <img src="img/portfolio-birthday-calendar.webp" width="640" height="640" loading="lazy" alt="" class="card__img">
@@ -156,7 +98,7 @@
                     </div>
                 </li>
             </ul>
-            <ul class="cards">
+            <ul class="cards rows">
                 <li class="card">
                     <div class="card__body">
                         <h3 class="card__title">Project Checker</h3>
@@ -174,9 +116,10 @@
                     </div>
                 </li>
             </ul>
-
+        </section>
+        <section class="writing" id="writing">
             <h2 class="work__heading">Selected writing</h2>
-            <ul class="cards">
+            <ul class="cards rows">
                 <li class="card">
                     <div class="card__body">
                         <h3 class="card__title">Is Jetpack Compose Ready for You?</h3>
@@ -226,36 +169,66 @@
                     </div>
                 </li>
             </ul>
-
         </section>
+        <section class="about-me" id="about">
+            <h2 class="work__heading">About</h2>
+            <div class="about-me__grid">
+                <div>
+                    <p class="about-me__lead">I am a passionate developer, that has not pigeonholed himself into one area of coding.
+                    While I am working in a Mobile setting, I also code in FED and BED environments.
+                    I enjoy exploring new technologies and figuring things out by trial and error.
+                    I thrive when working with others and am profoundly apt in mentoring those around me.</p>
+                </div>
+                <img src="img/dev-tomer-02.webp" width="488" height="724" loading="lazy" alt="Tomer standing at the mouth of a cave" class="about-me__img">
+            </div>
+            <div class="services">
+                <div>
+                    <h3>Mobile Development</h3>
+                    <p>Working in mobile since 2016. Today I work on an <strong>SDK</strong> for Android and iOS used by millions, and publish my own apps and <strong>Flutter</strong> packages.</p>
+                </div>
+                <div>
+                    <h3>Frontend Development</h3>
+                    <p>I use <strong>TypeScript</strong> at work, and explore React, Vue and Angular through side projects.</p>
+                </div>
+                <div>
+                    <h3>Backend Development</h3>
+                    <p>I build <strong>NodeJS</strong> services for my side projects, including one that checks they're all online.</p>
+                </div>
+                <div>
+                    <h3>Technical Articles</h3>
+                    <p>I write up the hard problems I solve, in 78 articles on <strong>Medium</strong>, <strong>freeCodeCamp News</strong> and <strong>HackerNoon</strong>.</p>
+                </div>
+            </div>
+        </section>
+        </main>
 
 
         <footer class="footer">
             <a href="mailto:tomerpacific@gmail.com" class="footer__link">tomerpacific@gmail.com</a>
             <ul class="social-list">
                 <li class="social-list__item">
-                    <a href="https://github.com/TomerPacific" class="social-list__link" target="_blank" title="GitHub Profile">
-                        <i class="fab fa-github"></i>
+                    <a href="https://github.com/TomerPacific" class="social-list__link" target="_blank" title="GitHub Profile" aria-label="GitHub Profile">
+                        <i class="fab fa-github" aria-hidden="true"></i>
                     </a>
                 </li>
                 <li class="social-list__item">
-                    <a href="https://play.google.com/store/apps/developer?id=tomerpacific" class="social-list__link" target="_blank" title="Google Play Store Profile">
-                        <i class="fab fa-google-play"></i>
+                    <a href="https://play.google.com/store/apps/developer?id=tomerpacific" class="social-list__link" target="_blank" title="Google Play Store Profile" aria-label="Google Play Store Profile">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
                     </a>
                 </li>
                 <li class="social-list__item">
-                    <a href="https://stackoverflow.com/users/10632369/tomerpacific" class="social-list__link orange-highlight" target="_blank" title="StackOverflow Profile">
-                        <i class="fab fa-stack-overflow"></i>
+                    <a href="https://stackoverflow.com/users/10632369/tomerpacific" class="social-list__link orange-highlight" target="_blank" title="StackOverflow Profile" aria-label="StackOverflow Profile">
+                        <i class="fab fa-stack-overflow" aria-hidden="true"></i>
                     </a>
                 </li>
                 <li class="social-list__item">
-                    <a href="https://medium.com/@tomerpacific" class="social-list__link" target="_blank" title="Medium Profile">
-                        <i class="fab fa-medium-m"></i>
+                    <a href="https://medium.com/@tomerpacific" class="social-list__link" target="_blank" title="Medium Profile" aria-label="Medium Profile">
+                        <i class="fab fa-medium-m" aria-hidden="true"></i>
                     </a>
                 </li>
                 <li class="social-list__item">
-                    <a href="https://pub.dev/packages/enhanced_drop_down" class="social-list__link" target="_blank" title="Flutter Package">
-                        <i class="fas fa-feather-alt"></i>
+                    <a href="https://pub.dev/packages/enhanced_drop_down" class="social-list__link" target="_blank" title="Flutter Package" aria-label="Flutter Package">
+                        <i class="fas fa-feather-alt" aria-hidden="true"></i>
                     </a>
                 </li>
             </ul>
